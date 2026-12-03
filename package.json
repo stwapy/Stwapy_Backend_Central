@@ -1,0 +1,27 @@
+{
+  "name": "@stwapy/backend-central",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Stwapy Central Control Plane & API Gateway - Node.js + Fastify + TypeScript",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.1",
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "fastify": "^4.28.1",
+    "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "@types/bcryptjs": "^2.4.6",
+    "@types/jsonwebtoken": "^9.0.6",
+    "@types/node": "^20.11.24",
+    "tsx": "^4.19.0",
+    "typescript": "^5.3.3"
+  }
+}
